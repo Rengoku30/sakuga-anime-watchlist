@@ -1,0 +1,73 @@
+/* Sakuga Studio (Light) & Midnight Anime (Dark) Theme Tokens */
+/* Maps cleanly into all Sakuga VFX Shadow DOM --sk-* variables */
+
+:root,
+[data-theme="light"] {
+  --bg: #f6f5fe;
+  --bg-elev: #ffffff;
+  --bg-subtle: #eeecfc;
+  --ink: #1d1a4a;
+  --ink-muted: #686299;
+  --border: #1d1a4a;
+  --border-soft: #d7d4f2;
+  --accent: #ff5fa8;
+  --accent-strong: #e83d8e;
+  --accent-soft: #ffe4f1;
+  --indigo: #635bff;
+  --al-bg: #38bdf8;
+  --al-ink: #082f49;
+  --mal-bg: #facc15;
+  --mal-ink: #422006;
+  --shadow-hard: 5px 6px 0 #c9c5f7;
+  --shadow-card: 4px 5px 0 #1d1a4a;
+  --grid-dot: rgba(90, 79, 216, 0.12);
+
+  /* Sakuga VFX Shadow DOM tokens */
+  --sk-card: #ffffff;
+  --sk-ink: #1d1a4a;
+  --sk-dim: #736da3;
+  --sk-soft: #c5c0ff;
+  --sk-pri: #8f8df7;
+  --sk-pri-ink: #1d1a4a;
+  --sk-acc: #ff5fa8;
+  --sk-track: #d0cef0;
+  --sk-on-pri: #ffffff;
+  --sk-bw: 2.8px;
+  --sk-r: 14px;
+  --sk-sh: 4px 5px 0 var(--sk-soft);
+}
+
+[data-theme="dark"] {
+  --bg: #0e0c1d;
+  --bg-elev: #181430;
+  --bg-subtle: #231e45;
+  --ink: #f4f3ff;
+  --ink-muted: #a6a0d6;
+  --border: #534b94;
+  --border-soft: #2f295c;
+  --accent: #ff5fa8;
+  --accent-strong: #ff7ab8;
+  --accent-soft: rgba(255, 95, 168, 0.18);
+  --indigo: #8f8df7;
+  --al-bg: #38bdf8;
+  --al-ink: #082f49;
+  --mal-bg: #facc15;
+  --mal-ink: #422006;
+  --shadow-hard: 5px 6px 0 #070512;
+  --shadow-card: 4px 5px 0 #05040d;
+  --grid-dot: rgba(143, 141, 247, 0.14);
+
+  /* Sakuga VFX Shadow DOM tokens */
+  --sk-card: #1b1736;
+  --sk-ink: #f4f3ff;
+  --sk-dim: #a6a0d6;
+  --sk-soft: #3a336e;
+  --sk-pri: #7c74f5;
+  --sk-pri-ink: #ffffff;
+  --sk-acc: #ff5fa8;
+  --sk-track: #322c61;
+  --sk-on-pri: #ffffff;
+  --sk-bw: 2.6px;
+  --sk-r: 14px;
+  --sk-sh: 4px 5px 0 #070512;
+}
